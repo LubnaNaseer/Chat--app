@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat App</title>
+  <link rel="shortcut icon" href="./imges/chat.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="imges/images.jpg" alt="user" class="profile-img" />
+      <h2>Chat Room</h2>
+    </div>
+    <button id="logOut">Logout</button>
+  </nav>
+
+  <!--Chat Container -->
+  <div id="chat-container">
+    <div id="chat-box"></div>
+    <div id="input-area">
+      <input type="text" id="messageInput" placeholder="Type your message here..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <!--  Footer -->
+  <footer>
+    <p>✨ Chat App – Made with ❤️ by Lubna</p>
+  </footer>
+
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
